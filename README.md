@@ -1,4 +1,5 @@
 # 👋 Hello, I'm Justice Gooch!
+Owner of Icarian Software Solutions LLC | Full-stack Developer at Legends Global
 
 ![Profile Views](https://komarev.com/ghpvc/?username=jugooch&color=blue)
 
@@ -12,9 +13,9 @@ Welcome to my GitHub profile! I'm a Full-stack Developer and UI designer that fo
 ![Frameworks & Libraries](https://skillicons.dev/icons?i=vue,flutter,react)
 ![Tools](https://skillicons.dev/icons?i=git,figma,heroku,azure,ai)
 
-- **Languages**: C#, JavaScript, Java, TypeScript, HTML, CSS
-- **Frameworks**: Vue, Flutter, React, NextJS, Tailwind
-- **Databases**: MySQL, MongoDB, Firebase, Supabase
+- **Languages**: JavaScript, C#, Java, TypeScript, HTML, CSS
+- **Frameworks**: Vue, Flutter, React, NextJS, Tailwind, Expo
+- **Databases**: Supabase, MySQL, MongoDB, Firebase
 - **Tools**: Figma, Git, Jira, Heroku, Azure, Jetbrains IDEs (PHP Storm and IntelliJ), VS Code, Adobe Creative Cloud
 
 ---
@@ -31,11 +32,6 @@ Welcome to my GitHub profile! I'm a Full-stack Developer and UI designer that fo
 
 **Description**: A landing page I was contracted to build for ClearStack AI. Using Figma for design, I collaborated closely with the company's founders to iteratively create a user-friendly and visually appealing interface. Extensive user testing was conducted to ensure simplicity and ease of use, resulting in a landing page that effectively communicates the company's value proposition while providing a great user experience.
 
-### [ODDSpot Sports Odds](https://github.com/jugooch/ODDSpot-Sports-Odds)
-> C#, Vue, Azure, Heroku
-
-**Description**: A dynamic website built using Vue and C#, designed to display sports betting odds via a third-party API. This project aimed to provide users with real-time sports data, enhancing their betting experiences with accurate and timely information. Designed collaboratively in Figma, the website's UI/UX was crafted with user engagement at the forefront, ensuring ease of navigation. The development process involved a team working together through Git for version control, and the final product was deployed using Heroku and Azure for seamless access and reliability.
-
 Check out more of my projects [here](https://github.com/jugooch?tab=repositories).
 
 ---
@@ -46,6 +42,7 @@ Check out more of my projects [here](https://github.com/jugooch?tab=repositories
   - Worked on the e-commerce platforms, specifically web applications supporting multi-tenancy.
   - Utilized Java for backend development and Next.js for frontend development
   - Engaged in full-stack software development, including API integration and frontend implementation.
+  - Managed development team and customer priorities in an Agile environment.
 
 - **Software Developer** at **Reynolds and Reynolds** (08/2024 - 05/2025)
   - Contributed to the development of Auto Vision, a web application designed for car dealerships to view, track, and sell cars.
@@ -67,18 +64,17 @@ Check out more of my projects [here](https://github.com/jugooch?tab=repositories
 
 ## 🌱 Currently Learning:
 
-- Web3 & Solana Blockchains
-- Content Creation
+- Agentic development
+- Mobile application lifecycles
 
 ---
 
 ## 📬 Connect with Me:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/justicegooch)
-[![Email](https://img.shields.io/badge/Email-Send-blue?style=flat&logo=gmail)](mailto:justicegooch@gmail.com)
 
 ---
 
 ## 🎯 Goals for 2026:
 
-- Explore ways Web3 can be used to improve user experiences
+- Publish a consumer facing application on the app store
