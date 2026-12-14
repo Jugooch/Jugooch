@@ -3,46 +3,32 @@ Owner of Icarian Software Solutions LLC | Full-stack Developer at Legends Global
 
 ![Profile Views](https://komarev.com/ghpvc/?username=jugooch&color=blue)
 
-Welcome to my GitHub profile! I'm a Full-stack Developer and UI designer that focuses on User Retention. Here, you'll find various projects that I've worked on, showcasing my skills and experience.
-
----
+Full-Stack Software Engineer specializing in enterprise e-commerce, SaaS, and end-to-end product development. Experienced in building 
+and operating production applications using React, Next.js, TypeScript, Java, C#, and Python, including multi-tenant platforms supporting 
+100+ storefronts. Technical leadership experience coordinating a nine-person engineering and support team. Strong background bridging 
+software engineering, product design, and UI/UX to take products from concept through production. 
 
 ## 🔧 Technologies & Tools:
+![Languages](https://skillicons.dev/icons?i=ts,js,cs,java,py,dart)
+![Frameworks & Libraries](https://skillicons.dev/icons?i=react,nextjs,vue,flutter,tailwind,spring,dotnet)
+![Data & Tools](https://skillicons.dev/icons?i=postgres,mysql,supabase,firebase,azure,vercel,cloudflare,git,figma)
 
-![Programming Languages](https://skillicons.dev/icons?i=cs,java,javascript,typescript,html,css,dart)
-![Frameworks & Libraries](https://skillicons.dev/icons?i=vue,flutter,react)
-![Tools](https://skillicons.dev/icons?i=git,figma,heroku,azure,ai)
+- **Languages**: TypeScript, JavaScript, C#, Java, Python, SQL, Dart
+- **Frontend**: React, Next.js, Vue.js, Flutter, Tailwind CSS
+- **Backend**: Spring Boot, ASP.NET, REST APIs, Microservices Architecture
+- **Data**: PostgreSQL, MySQL, Supabase, Firebase, Dataverse
+- **Cloud & DevOps**: Azure, Vercel, Cloudflare, CI/CD, Git
+- **Design**: Figma, UI/UX, Prototyping, Design Systems
+- **AI**: OpenAI API, Anthropic API, LLM Integration
 
-- **Languages**: JavaScript, C#, Java, TypeScript, HTML, CSS
-- **Frameworks**: Vue, Flutter, React, NextJS, Tailwind, Expo
-- **Databases**: Supabase, MySQL, MongoDB, Firebase
-- **Tools**: Figma, Git, Jira, Heroku, Azure, Jetbrains IDEs (PHP Storm and IntelliJ), VS Code, Adobe Creative Cloud
-
----
-
-## 🚀 Projects:
-
-### [University Student Application](https://github.com/jugooch/gcu_student_app)
-> Flutter, Firebase, Dart, Figma, Adobe Creative Cloud
-
-**Description**: This Application is a redesign of Grand Canyon University's (GCU's) mobile student application. The point of this redesign was to condense the amount of applications that GCU students have to download. As of right now, students download upwards of 8 to 9 applications to do various GCU-related tasks; this app shrinks that down to 1. The problem's students had with downloading so many apps is the amount of space it took up on their device, and the poor user experience that was related to moving between multiple applications just to do small everyday tasks. This app reduces the amount of space taken up, and also improves that user experience by keeping everything important for every-day life in one location. It utilizes Flutter as a frontend framework to support use across different platforms and is designed based on an entire UI/UX case study done on current GCU students.
-
-### [ClearStack AI Landing Page](https://www.clearstack.ai/)
-> Vue, Heroku, JavaScript, Figma, HTML, CSS
-
-**Description**: A landing page I was contracted to build for ClearStack AI. Using Figma for design, I collaborated closely with the company's founders to iteratively create a user-friendly and visually appealing interface. Extensive user testing was conducted to ensure simplicity and ease of use, resulting in a landing page that effectively communicates the company's value proposition while providing a great user experience.
-
-Check out more of my projects [here](https://github.com/jugooch?tab=repositories).
-
----
 
 ## 💼 Experience:
 
-- **Software Engineer** at **Legends Global** (09/2025 - Present)
-  - Worked on the e-commerce platforms, specifically web applications supporting multi-tenancy.
-  - Utilized Java for backend development and Next.js for frontend development
-  - Engaged in full-stack software development, including API integration and frontend implementation.
-  - Managed development team and customer priorities in an Agile environment.
+  - **Full-Stack E-Commerce Engineer** at **Legends Global** (09/2025 - 12/2026)
+    - Developed and maintained a multi-tenant B2B e-commerce platform supporting 100+ storefronts for international enterprise clients, including Real Madrid, FIFA, and Borussia Dortmund, using Next.js, TypeScript, and Java microservices. 
+    - Assumed day-to-day leadership of a nine-person development and support team, overseeing development priorities, production support, issue resolution, and feature delivery.
+    - Met directly with clients on a weekly basis to gather requirements, address technical and business needs, and translate client priorities into actionable development work for the engineering team.
+    - Reduced the active engineering backlog from 100+ items to approximately 10 by restructuring ticket prioritization and focusing development efforts on high-impact issues and technical improvements.
 
 - **Software Developer** at **Reynolds and Reynolds** (08/2024 - 05/2025)
   - Contributed to the development of Auto Vision, a web application designed for car dealerships to view, track, and sell cars.
@@ -60,21 +46,11 @@ Check out more of my projects [here](https://github.com/jugooch?tab=repositories
   - Worked alongside the front-end and UI/UX team to help create a design system for the company.
   - Used Vue and Wicket to build internal tools that increased productivity within the company by over 20%.
 
----
-
 ## 🌱 Currently Learning:
 
 - Agentic development
-- Mobile application lifecycles
-
----
+- Unreal Engine Environment Design
 
 ## 📬 Connect with Me:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/justicegooch)
-
----
-
-## 🎯 Goals for 2026:
-
-- Publish a consumer facing application on the app store
