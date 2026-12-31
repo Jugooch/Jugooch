@@ -19,7 +19,7 @@ software engineering, product design, and UI/UX to take products from concept th
 - **Data**: PostgreSQL, MySQL, Supabase, Firebase, Dataverse
 - **Cloud & DevOps**: Azure, Vercel, Cloudflare, CI/CD, Git
 - **Design**: Figma, UI/UX, Prototyping, Design Systems
-- **AI**: OpenAI API, Anthropic API, LLM Integration
+- **AI**: OpenAI API, Anthropic API, LLM Integration, Claude Code, Codex, DeepSeek
 
 
 ## 💼 Experience:
