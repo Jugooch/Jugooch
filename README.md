@@ -1,5 +1,5 @@
 # 👋 Hello, I'm Justice Gooch!
-Owner of Icarian Software Solutions LLC | Full-stack Developer at Legends Global
+Owner of Icarian Software Solutions LLC | Full-stack Software Engineer
 
 ![Profile Views](https://komarev.com/ghpvc/?username=jugooch&color=blue)
 
